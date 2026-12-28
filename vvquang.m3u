@@ -16,7 +16,7 @@ https://dethich.pw/vtv5tn/index.m3u8
 #EXTINF:-1,VTV6 HD
 https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1,VTV7 HD
-https://vmttv.dpdns.org/tv360/?id=vtv7
+https://dethich.pw/vtv7/index.m3u8
 #EXTINF:-1,VTV8 HD
 https://dethich.pw/vtv8/index.m3u8
 #EXTINF:-1,VTV9 HD
@@ -27,9 +27,13 @@ https://dethich.pw/vtv10/index.m3u8
 https://dethich.pw/htvthethao/index.m3u8
 #EXTINF:-1,HTV2 - Vie Channel
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
+#EXTINF:-1,ON Vie Giải Trí HD
+https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
+#EXTINF:-1,Vie Dramas HD
+https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
 #EXTINF:-1,HTVC Phim HD
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1,ANTV HD
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1,QTTV - Quảng Trị
-https://freem3u.xyz/api/live/play.m3u8?vid=83
+https://vmttv.dpdns.org/tv360/?id=quang-tri
