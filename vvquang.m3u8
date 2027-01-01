@@ -1,261 +1,45 @@
 #EXTM3U
 #EXTINF:-1,VTV1
-https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV2
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV3
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV4
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV5
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV5 Tây Nam Bộ
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV5 Tây Nguyên
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV6
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6tt/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV7
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV8
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV9
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV10
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv10/master.m3u8
-#EXTINF:-1,HTV1
-https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
-#EXTINF:-1,HTV2
-https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
-#EXTINF:-1,HTV3
-https://vmttv.dpdns.org/tv360/?id=htv3
-#EXTINF:-1,HTV4
-https://vmttv.dpdns.org/tv360/?id=htv4
-#EXTINF:-1,HTV5
-https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd
-#EXTINF:-1,HTV7
-https://vmttv.dpdns.org/tv360/?id=htv7-hd
-#EXTINF:-1,HTV9
-https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/hcmtv/playlist.m3u8
-#EXTINF:-1,HTVC Thể Thao
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/playlist-pre_1080p.m3u8
+#EXTINF:-1,HTV Thể Thao HD
 https://dethich.pw/htvthethao/index.m3u8
-#EXTINF:-1,HTVC Du Lịch
-https://vmttv.dpdns.org/tv360/?id=htvc-du-lich-cuoc-song
-#EXTINF:-1,HTVC Gia Đình
-https://vmttv.dpdns.org/tv360/?id=htvc-gia-dinh
-#EXTINF:-1,HTVC Phim
-https://vmttv.dpdns.org/tv360/?id=htvc-phim-truyen-hd
-#EXTINF:-1,HTVC Phụ Nữ
-https://vmttv.dpdns.org/tv360/?id=htvc-phu-nu
-#EXTINF:-1,HTVC Thuần Việt
-https://vmttv.dpdns.org/tv360/?id=htvc-thuan-viet
-#EXTINF:-1,HTVC+
-https://vmttv.dpdns.org/tv360/?id=htvc
-#EXTINF:-1,Tuyên Quang
-https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8
-#EXTINF:-1,Cao Bằng
-http://luuchieu.truyenhinhso.vn/media/live/FEC4E26FBD78CE924E91BC03/index.m3u8
-#EXTINF:-1,Lạng Sơn
-http://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
-#EXTINF:-1,Thái Nguyên
-https://streaming.thainguyentv.vn/hls/livestream.m3u8
-#EXTINF:-1,Quảng Ninh 1
-https://cdn.baoquangninh.vn/live/285f5e4256ea38d48eebdc6175909c847fe/chunklist.m3u8
-#EXTINF:-1,Quảng Ninh 3
-https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
-#EXTINF:-1,Bắc Ninh
-http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8
-#EXTINF:-1,Lào Cai
-https://live.baolaocai.vn/channel2/stream.m3u8
-#EXTINF:-1,Phú Thọ
-http://luuchieu.truyenhinhso.vn/media/live/CE1E70274C63655E3F35FE4E/index.m3u8
-#EXTINF:-1,Hà Nội 1
-http://luuchieu.truyenhinhso.vn/media/live/D8F673B9DBBAECC4D440A0B4/index.m3u8
-#EXTINF:-1,Hà Nội 2
-http://luuchieu.truyenhinhso.vn/media/live/1FCC257A30175B8AC7BC4B3F/index.m3u8
-#EXTINF:-1,Sơn La
-https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-#EXTINF:-1,Điện Biên
-http://ott4.nethubtv.vn/live/dbientv/chunklist_2.m3u8
-#EXTINF:-1,Lai Châu
-http://luuchieu.truyenhinhso.vn/media/live/AF157BFA0E9FE004C61AD76E/index.m3u8
-#EXTINF:-1,Hải Phòng
-http://luuchieu.truyenhinhso.vn/media/live/92B1DFD1EC042E0358662585/index.m3u8
-#EXTINF:-1,Hải Phòng 3
-http://live-hq.evgcdn.net/live/28548ca35823d41426d8b3da7ed82bdab13/chunklist.m3u8
-#EXTINF:-1,Hưng Yên
-http://live-hq.evgcdn.net/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/chunklist.m3u8
-#EXTINF:-1,Ninh Bình
-https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
-#EXTINF:-1,Thanh Hóa
-http://cdnet-cdn-02.onsports.vn/hls/THANHHOATV/03.m3u8
-#EXTINF:-1,Nghệ An
-https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8
-#EXTINF:-1,Hà Tĩnh
-http://ott3.nethubtv.vn/live/hatinhtv/chunklist_2.m3u8
-#EXTINF:-1,Quảng Trị
-https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8
-#EXTINF:-1,Huế
-https://live.huetv.com.vn/TRT-Online/playlist.m3u8
-#EXTINF:-1,Đà Nẵng 1
-http://live-hq.evgcdn.net/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
-#EXTINF:-1,Đà Nẵng 2
-http://live-hq.evgcdn.net/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8
-#EXTINF:-1,Quảng Ngãi 1
-https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8
-#EXTINF:-1,Quảng Ngãi 2
-https://ott3.nethubtv.vn/live/bentretv/chunklist_2.m3u8
-#EXTINF:-1,Khánh Hòa
-https://cdnbaokhanhhoa.com/live/1332e3a79e27_std.m3u8
-#EXTINF:-1,Khánh Hòa 1
-https://cdnbaokhanhhoa.com/live/90405a889081_std.m3u8
-#EXTINF:-1,Gia Lai
-https://tv.gialaitv.vn/tv.m3u8
-#EXTINF:-1,Đắk Lắk
-https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
-#EXTINF:-1,Lâm Đồng 1
-http://luuchieu.truyenhinhso.vn/media/live/60142775E3B8083AB9D76E29/index.m3u8
-#EXTINF:-1,Lâm Đồng 2
-http://luuchieu.truyenhinhso.vn/media/live/5609ACBAE41E5281B3F67282/index.m3u8
-#EXTINF:-1,Tây Ninh
-https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
-#EXTINF:-1,Đồng Nai 1
-https://luuchieu.truyenhinhso.vn/media/live/6910E4E4CB9096DAFF1E917C/index.m3u8
-#EXTINF:-1,Đồng Nai 2
-https://luuchieu.truyenhinhso.vn/media/live/12935D096941E2BA0ABCCF41/index.m3u8
-#EXTINF:-1,Đồng Tháp 1
-https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
-#EXTINF:-1,Đồng Tháp 2
-https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
-#EXTINF:-1,Vĩnh Long 1
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/dp-vinhlong1tv/playlist_720p.m3u8
-#EXTINF:-1,Vĩnh Long 2
-https://vmttv.dpdns.org/tv360/?id=vinh-long-2
-#EXTINF:-1,Vĩnh Long 3
-https://vmttv.dpdns.org/tv360/?id=vinh-long-3
-#EXTINF:-1,Vĩnh Long 5
-https://vmttv.dpdns.org/tv360/?id=vinh-long-5
-#EXTINF:-1,An Giang 1
-https://tv.angiangtv.vn/live/kgtv/kgtv.m3u8
-#EXTINF:-1,An Giang 2
-https://tv.angiangtv.vn/live/kgtv2/kgtv2.m3u8
-#EXTINF:-1,An Giang 3
-https://tv.angiangtv.vn/live/kgtv1/kgtv1.m3u8
-#EXTINF:-1,Cần Thơ 1
-https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:-1,Cần Thơ 2
-https://live.canthotv.vn/cs2/live.stream/chunklist.m3u8
-#EXTINF:-1,Cần Thơ 3
-https://live.canthotv.vn/cs3/tv/chunklist.m3u8
-#EXTINF:-1,Cà Mau
-https://tv.ctvcamau.vn/live/tv/tv.m3u8
-v360/?id=vtv5-tay-nguyen
-#EXTINF:-1,VTV6
-https://vmttv.dpdns.org/tv360/?id=vtv6
-#EXTINF:-1,VTV7
-https://vmttv.dpdns.org/tv360/?id=vtv7
-#EXTINF:-1,VTV8
-https://vmttv.dpdns.org/tv360/?id=vtv8
-#EXTINF:-1,VTV9
-https://vmttv.dpdns.org/tv360/?id=vtv9
-#EXTINF:-1,VTV10
-https://vmttv.dpdns.org/tv360/?id=vtv10
-#EXTINF:-1,ON Vie Giải Trí
-https://freem3u.xyz/api/live/play.m3u8?vid=180
-#EXTINF:-1,ON Phim Việt
-https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd
-#EXTINF:-1,On Movies - You TV
-https://freem3u.xyz/api/live/play.m3u8?vid=181
-#EXTINF:-1,ON E- Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=182
-#EXTINF:-1,On O2TV
-https://freem3u.xyz/api/live/play.m3u8?vid=136
-#EXTINF:-1,On BiBi
-https://freem3u.xyz/api/live/play.m3u8?vid=178
-#EXTINF:-1,ON Info TV
-https://tpninosaga.duckdns.org/source/tv360.m3u8?id=189&token=NinoEra36
-#EXTINF:-1,ON Cine
-https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:-1,ON Style TV
-https://freem3u.xyz/api/live/play.m3u8?vid=184
-#EXTINF:-1,On Music
-https://freem3u.xyz/api/live/play.m3u8?vid=185
-#EXTINF:-1,ON TRENDING TV
-https://freem3u.xyz/api/live/play.m3u8?vid=186
-#EXTINF:-1,ON Vie Dramas
-https://freem3u.xyz/api/live/play.m3u8?vid=177
-#EXTINF:-1,ON V Family
-https://freem3u.xyz/api/live/play.m3u8?vid=187
-#EXTINF:-1,On Kids
-https://freem3u.xyz/api/live/play.m3u8?vid=179
-#EXTINF:-1,On Life
-https://freem3u.xyz/api/live/play.m3u8?vid=188
-#EXTINF:-1,On Golf
-https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
-#EXTINF:-1,SCTV1
-https://vmttv.dpdns.org/VTVGo/?sctv1
-#EXTINF:-1,SCTV2 - TODAY TV
-https://freem3u.xyz/api/live/play.m3u8?vid=201
-#EXTINF:-1,SCTV3
-https://vmttv.dpdns.org/VTVGo/?sctv3
-#EXTINF:-1,SCTV4
-https://vmttv.dpdns.org/VTVGo/?sctv4
-#EXTINF:-1,SCTV5
-https://vmttv.dpdns.org/VTVGo/?sctv5
-#EXTINF:-1,SCTV6
-https://freem3u.xyz/api/live/play.m3u8?vid=232
-#EXTINF:-1,SCTV7
-https://vmttv.dpdns.org/VTVGo/?sctv7
-#EXTINF:-1,SCTV8
-https://vmttv.dpdns.org/ https://vips-livecdn.fptplay.net/live/media/event-04/hls_avc_v6/index.m3u8VTVGo/?sctv8
-#EXTINF:-1,SCTV9
-https://vmttv.dpdns.org/VTVGo/?sctv9
-#EXTINF:-1,SCTV10
-https://vmttv.dpdns.org/VTVGo/?sctv10
-#EXTINF:-1,SCTV11
-https://vmttv.dpdns.org/VTVGo/?sctv11
-#EXTINF:-1,SCTV12
-https://vmttv.dpdns.org/VTVGo/?sctv12
-#EXTINF:-1,SCTV13
-https://vmttv.dpdns.org/VTVGo/?sctv13
-#EXTINF:-1,SCTV14
-https://vmttv.dpdns.org/VTVGo/?sctv14
-#EXTINF:-1,SCTV16
-https://vmttv.dpdns.org/VTVGo/?sctv16
-#EXTINF:-1,SCTV18
-https://vmttv.dpdns.org/VTVGo/?sctv18
-#EXTINF:-1,SCTV19
-https://vmttv.dpdns.org/VTVGo/?sctv19
-#EXTINF:-1,SCTV20
-https://vmttv.dpdns.org/VTVGo/?sctv20
-#EXTINF:-1,SCTV21 - Việt Nam Ký Ức
-https://vmttv.dpdns.org/VTVGo/?sctv21
-#EXTINF:-1,SCTV Phim Tổng Hợp
-https://vmttv.dpdns.org/VTVGo/?sctvphim
-#EXTINF:-1,HTV1 - Báo và PTTH Thành Phố Hồ Chí Minh
-https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1,HTV2 - Vie Channel
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
-#EXTINF:-1,HTV3 - Báo và PTTH Thành Phố Hồ Chí Minh
-https://freem3u.xyz/api/live/play.m3u8?vid=192
-#EXTINF:-1,HTV4 - Báo và PTTH Thành Phố Hồ Chí Minh
-https://freem3u.xyz/api/live/play.m3u8?vid=9
-#EXTINF:-1,HTV5 - B Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=151
-#EXTINF:-1,HTV7 - Báo và PTTH Thành Phố Hồ Chí Minh
-https://freem3u.xyz/api/live/play.m3u8?vid=193
-#EXTINF:-1,HTV9 - Báo và PTTH Thành Phố Hồ Chí Minh
-https://freem3u.xyz/api/live/play.m3u8?vid=194
-#EXTINF:-1,HTV Thể Thao
-https://vmttv.dpdns.org/tv360/?id=htv-the-thao
-#EXTINF:-1,HTVC Thuần Việt
-https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTINF:-1,HTVC Gia đình HD
-https://freem3u.xyz/api/live/play.m3u8?vid=11
-#EXTINF:-1,HTVC Phụ nữ HD
-https://freem3u.xyz/api/live/play.m3u8?vid=12
-#EXTINF:-1,HTVC Du lịch Cuộc sống HD
-https://freem3u.xyz/api/live/play.m3u8?vid=133
+#EXTINF:-1,ON Vie Giải Trí HD
+https://freem3u.xyz/api/live/play.m3u8?vid=180
+#EXTINF:-1,Vie Dramas HD
+https://freem3u.xyz/api/live/play.m3u8?vid=177
+#EXTINF:-1,HTVC Phim HD
+https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1,ANTV HD
+https://freem3u.xyz/api/live/play.m3u8?vid=20
+#EXTINF:-1,QTTV - Quảng Trị
+https://freem3u.xyz/api/live/play.m3u8?vid=83
+#EXTINF:-1,QPVN
+https://freem3u.xyz/api/live/play.m3u8?vid=19
+ay.m3u8?vid=133
 #EXTINF:-1,HTVC Phim HD
 https://freem3u.xyz/api/live/play.m3u8?vid=15
 #EXTINF:-1,HTVC Plus HD
