@@ -23,16 +23,14 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/playlist-pre_1080p.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/playlist-pre_1080p.m3u8
 #EXTINF:-1,VTV10
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/playlist-pre_1080p.m3u8
-#EXTINF:-1,HTV Thể Thao HD
-https://dethich.pw/htvthethao/index.m3u8
 #EXTINF:-1,HTV2 - Vie Channel
-https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
+https://freem3u.xyz/api/live/play.m3u8?vid=191
 #EXTINF:-1,ON Vie Giải Trí HD
 https://freem3u.xyz/api/live/play.m3u8?vid=180
 #EXTINF:-1,Vie Dramas HD
 https://freem3u.xyz/api/live/play.m3u8?vid=177
 #EXTINF:-1,HTVC Phim HD
-https://dethich.pw/htvcphim/index.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=15
 #EXTINF:-1,ANTV HD
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1,QTTV - Quảng Trị
